@@ -3,5 +3,5 @@ version: 2.0.0
 description: >-
   Prompt dan QC video anime dengan character lock item per item, storyboard
   3x3, kamera terkunci, gerbang generate setelah persetujuan pengguna, QC
-  empat buku, label status bukti, dan aturan diskusi wajib sumber.
+  empat buku, dan label status bukti.
 entry: SKILL.md

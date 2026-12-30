@@ -23,14 +23,7 @@ label status bukti.
 2. Skill ini memandu prompt dan QC. Skill ini tidak generate video sendiri;
    agent tetap butuh tool video dan kredit.
 3. Aturan terpenting: storyboard dicek dulu, generate hanya setelah
-   pengguna bilang jalan, dan setiap bahan diskusi wajib ada sumbernya.
-
-## Aturan sumber (wajib)
-
-Diskusi juga harus ada sumbernya, jangan asal. Setiap klaim, contoh, atau
-aturan baru yang mau masuk SOP wajib menyebut sumbernya (link, dokumen,
-atau hasil uji yang bisa ditunjuk). Bahan tanpa sumber tidak masuk SOP;
-statusnya paling tinggi "Contoh" atau "Belum terbukti", bukan "Terbukti".
+   pengguna bilang jalan.
 
 ## Status bukti
 

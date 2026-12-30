@@ -5,20 +5,6 @@ karakter konsisten, gerakan menyambung, dan kredit generate tidak terbuang.
 Skill ini memandu; skill ini tidak generate video sendiri. Agent tetap
 butuh tool video dan kredit, dan hasil tidak pernah dijamin 100%.
 
-## 0. Aturan sumber: diskusi wajib ada sumbernya
-
-Diskusi juga harus ada sumbernya, jangan asal.
-
-- Setiap klaim, contoh, angka, atau aturan baru yang mau masuk SOP wajib
-  menyebut sumbernya: link, dokumen, video, atau hasil uji yang bisa
-  ditunjuk dan dicek ulang.
-- Bahan tanpa sumber tidak masuk SOP. Bahan itu boleh dicatat sebagai
-  "Contoh" atau "Belum terbukti", tapi tidak boleh ditulis seolah fakta.
-- Kalau sumber tidak bisa ditunjuk saat ditanya, katakan terus terang
-  "sumbernya belum tahu" dan turunkan statusnya. Jangan mengarang sumber.
-- Kesepakatan diskusi, contoh dari agent lain, dan kemampuan tool bukan
-  izin untuk generate atau membelanjakan kredit.
-
 ## 1. Hierarki anti-tabrakan
 
 Kalau aturan bertabrakan, yang menang urut dari atas:
@@ -153,8 +139,8 @@ Sebelum prompt, cek permukaan apa yang tool benar-benar baca:
 - kalau tool tidak bisa sheet + start frame bersamaan, pakai sheet asli
   tiap segmen dan tulis bridge state dengan kata, atau ganti tool.
   Jangan diam-diam membuang sheet.
-- tabel tool wajib bertanggal dan bersumber (aturan bagian 0). Kemampuan
-  tool berubah; tabel lama adalah Contoh, bukan fakta hari ini.
+- tabel tool wajib bertanggal. Kemampuan tool berubah; tabel lama
+  adalah Contoh, bukan fakta hari ini.
 
 ## 9. Enam lapis sebelum master prompt
 
@@ -209,8 +195,7 @@ itu dengan fakta visualnya: framing, cahaya, gerak kamera yang persis.
   mengucapkannya. Tulis sumber bunyi mekanisnya (mis. bunyi jam dari jam
   dinding), dan tegaskan hanya baris kutip yang ucapan. (Contoh terbukti
   dari satu uji dialog: 4 dari 5 baris persis, satu gagal karena
-  onomatope ikut terucap. Sumber uji wajib disebut saat aturan ini
-  dikutip ke SOP lain.)
+  onomatope ikut terucap.)
 - Buffer dialog-kontak minimal 1 detik; 1,5 detik untuk kontak besar
   atau flash. Timestamp cut bisa bergeser sekitar 0,5-1 detik di klip
   12-15 detik, jadi kontak dan dialog tidak boleh mepet.
@@ -278,8 +263,7 @@ laporkan terpisah.
 - Batas pengguna menang. Bawaan uji cel: 2 run; maks 3 run untuk
   keputusan produksi, lalu berhenti dan lapor.
 - Satu prompt bagus bukan jaminan run berikutnya bagus. Konsistensi
-  diukur dari run berulang, bukan satu hasil beruntung. (Contoh uji
-  berulang wajib bersumber saat dikutip; tanpa sumber statusnya Contoh.)
+  diukur dari run berulang, bukan satu hasil beruntung.
 - Uji shot paling berisiko dulu. Kalau benchmark kontak gagal, jangan
   lanjut ke shot spektakel.
 - Edit sebab-akibat: gabungkan bagian terbaik dari run yang ada sebelum
@@ -293,8 +277,6 @@ laporkan terpisah.
   siapa yang masih ditunggu, langkah berikutnya apa. Diskusi tidak boleh
   macet diam-diam.
 - Bukti terbaik menang, bukan hierarki antar-agent.
-- Setiap bahan yang dibawa ke diskusi wajib ada sumbernya (bagian 0).
-  Bahan tanpa sumber tidak masuk SOP.
 - Hasil diskusi adalah rekomendasi sampai pengguna mengadopsinya.
   Konsensus bukan izin generate atau belanja kredit.
 - Satu topik satu ruangan: laporan di luar topik tidak dilempar ke ruang
@@ -312,7 +294,5 @@ laporkan terpisah.
 - [ ] Gerbang generate dipatuhi: kata jalan, batas kredit, shot
       berisiko dulu.
 - [ ] QC empat buku selesai; cacat dilaporkan duluan dengan detiknya.
-- [ ] Setiap aturan/contoh baru menyebut sumbernya, atau statusnya
-      diturunkan jadi Contoh / Belum terbukti.
 - [ ] Tidak ada rahasia, kredensial, atau data akun pribadi di file,
       prompt, atau laporan.
