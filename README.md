@@ -1,6 +1,6 @@
 # 0xb Video Skills v2
 
-Skill untuk agent AI yang membuat prompt dan QC video anime, supaya hasil
+Skill untuk agent AI yang membuat prompt dan QC video, supaya hasil
 generate lebih konsisten: karakter tidak berubah-ubah, kamera terkunci,
 gerakan menyambung, dan kredit generate tidak terbuang untuk klip yang
 belum dicek.
@@ -12,14 +12,20 @@ label status bukti.
 
 ## Isi
 
-- `skills/reference-locked-anime-video/SKILL.md` — skill utama, satu file
-  mandiri.
+- `skills/reference-locked-anime-video/SKILL.md` — skill prompt dan QC
+  video anime, satu file mandiri.
 - `skills/reference-locked-anime-video/skill.yaml` — metadata skill.
+- `skills/video-prompt-universal/SKILL.md` — skill prompt video semua
+  jenis (anime, realistis, sinematik, produk, alam, manusia): template
+  lock/scene/action/camera/light/style/avoid, anti pengulangan, anti
+  kontradiksi, emosi bertahap, gerakan ringan ke berat, character lock,
+  dialog, dan audit 1 menit sebelum generate.
+- `skills/video-prompt-universal/skill.yaml` — metadata skill.
 
 ## Cara pakai
 
-1. Salin folder `skills/reference-locked-anime-video/` ke folder skills
-   agent kamu, atau tempel isi `SKILL.md` sebagai instruksi.
+1. Salin folder skill yang kamu butuhkan dari `skills/` ke folder skills
+   agent kamu, atau tempel isi `SKILL.md`-nya sebagai instruksi.
 2. Skill ini memandu prompt dan QC. Skill ini tidak generate video sendiri;
    agent tetap butuh tool video dan kredit.
 3. Aturan terpenting: storyboard dicek dulu, generate hanya setelah

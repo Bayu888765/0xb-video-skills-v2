@@ -1,0 +1,8 @@
+name: video-prompt-universal
+version: 1.0.0
+description: >-
+  Prompt video AI semua jenis (anime, realistis, sinematik, produk, alam,
+  manusia) dengan template lock/scene/action/camera/light/style/avoid,
+  anti pengulangan, anti kontradiksi, emosi bertahap, gerakan ringan ke
+  berat, character lock, dialog, audit 1 menit, dan QC sesudah generate.
+entry: SKILL.md
